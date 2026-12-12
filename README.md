@@ -19,6 +19,7 @@ $$V_{\text{target}} = 1.55\text{ V} - (\text{VID} \times 0.00625\text{ V})$$
 | **Conservative UV** | `0x35` (`53`) | `1.219 V` | `1236 mV` | **4.00 GHz** | `90.4 °C` | Recommended safe starting point |
 | **Sweet-Spot UV** | `0x38` (`56`) | `1.200 V` | `1224 mV` | **4.00 GHz** | `84–94 °C` | Validated 1T/4T/8T, 0 MCEs, eliminates throttling |
 | **Golden UV** | `0x3C` (`60`) | `1.175 V` | `1188 mV` | **4.00 GHz** | `92.0 °C` | Validated PassMark 19,586 (+9.4% vs avg), closed panel, 0 MCEs |
+| **Golden UV** | `0x3C` (`60`) | `1.175 V` | `1188 mV` | **4.00 GHz** | `92.0 °C` | Validated PassMark 19,586 (+9.4% vs avg), closed panel, 0 MCEs |
 
 ---
 
