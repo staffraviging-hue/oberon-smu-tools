@@ -62,3 +62,4 @@ sudo modprobe it87 force_id=0x8772
 sudo ./oberon-ctl.py fan max
 sudo ./oberon-ctl.py fan auto
 
+```
